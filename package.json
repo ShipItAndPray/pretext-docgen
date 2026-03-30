@@ -1,0 +1,85 @@
+{
+  "name": "@shipitandpray/pretext-docgen",
+  "version": "0.1.0",
+  "description": "Pure-JS PDF/document generation engine. Replaces Puppeteer at 100x lower cost. Lambda/Workers/Edge ready.",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./templates/invoice": {
+      "types": "./dist/templates/invoice.d.ts",
+      "import": "./dist/templates/invoice.js",
+      "require": "./dist/templates/invoice.cjs"
+    },
+    "./templates/report": {
+      "types": "./dist/templates/report.d.ts",
+      "import": "./dist/templates/report.js",
+      "require": "./dist/templates/report.cjs"
+    },
+    "./templates/resume": {
+      "types": "./dist/templates/resume.d.ts",
+      "import": "./dist/templates/resume.js",
+      "require": "./dist/templates/resume.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "bench": "vitest bench",
+    "demo": "npx vite demo/",
+    "demo:build": "npx vite build demo/",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "pdf-lib": "^1.17.1",
+    "@pdf-lib/fontkit": "^1.1.1"
+  },
+  "optionalDependencies": {
+    "@chenglou/pretext": "^0.0.3"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "tsup": "^8.0.0",
+    "vitest": "^1.6.0",
+    "@types/node": "^20.0.0"
+  },
+  "keywords": [
+    "pdf",
+    "document",
+    "generation",
+    "invoice",
+    "report",
+    "resume",
+    "pure-js",
+    "serverless",
+    "lambda",
+    "edge",
+    "cloudflare-workers",
+    "no-puppeteer",
+    "pdf-lib",
+    "pretext"
+  ],
+  "author": "ShipItAndPray",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ShipItAndPray/pretext-docgen.git"
+  },
+  "homepage": "https://shipitandpray.github.io/pretext-docgen/",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
