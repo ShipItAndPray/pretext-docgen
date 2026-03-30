@@ -1,5 +1,9 @@
 # @shipitandpray/pretext-docgen
 
+[![Live Demo](https://img.shields.io/badge/demo-live-brightgreen)](https://shipitandpray.github.io/pretext-docgen/) [![GitHub](https://img.shields.io/github/stars/ShipItAndPray/pretext-docgen?style=social)](https://github.com/ShipItAndPray/pretext-docgen)
+
+> **[View Live Demo](https://shipitandpray.github.io/pretext-docgen/)**
+
 **Generate PDFs at 100x lower cost. Pure JS. No Puppeteer. No Chrome. Lambda/Workers/Edge.**
 
 Document generation engine that replaces Puppeteer for PDF creation. Pure JavaScript. Runs anywhere JS runs -- AWS Lambda, Cloudflare Workers, Vercel Edge Functions, Deno Deploy, browsers.
